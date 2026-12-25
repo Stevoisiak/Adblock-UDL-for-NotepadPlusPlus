@@ -2,11 +2,15 @@
 ! Title: Adblock Syntax Test
 
 ! Network filters
-|http://example.org/
+! * Block by domain (https://adguard.com/kb/general/ad-filtering/create-own-filters/#blocking-by-domain-name)
 ||example.org^
+! * Block by exact address (https://adguard.com/kb/general/ad-filtering/create-own-filters/#blocking-exact-address)
+|http://example.org/
+! * Modifiers (https://adguard.com/kb/general/ad-filtering/create-own-filters/#basic-rule-modifiers-examples)
 ||example.org^$script,third-party,domain=example.com
 ||example.org^$script,domain=example.com|example.org
 ||example.org^$script,third-party,domain=example.com,important
+! * Unblock address (https://adguard.com/kb/general/ad-filtering/create-own-filters/#unblocking-an-address)
 @@|example.org/banner
 @@||example.org/banner
 
